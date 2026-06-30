@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5c0015/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5c0015/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 太上老君說安宅八陽經
+  date: '2015-08-29 00:16:42.954515'
+  source:
+    repository: kanripo
+    path: KR5c0015
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5c0015_000-ZTDZ.yaml, hash: 'sha256:011320e4c90afcc5682a4f221dc0045f9ba59d29c7eb78e34d9ba86f6348858b'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5c0015_000-ZTDZ.markers.yaml, hash: 'sha256:d35db24782cd9757512a6d26ea98e75bf03559d2cd6b4793497d738f6b2ec913'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5c0015_SJB_000-110372a
+    span:
+    - body
+    - 0
+    - 366
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:fb934b1d2a2570202781fc883a7a989ec4c63ddf16898953d5fa434033c0ad93
